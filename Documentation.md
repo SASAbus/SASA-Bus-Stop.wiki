@@ -7,3 +7,7 @@ http://opensasa.info/SASAplandata/?type=REC_ORT
 (alternatively, download the data as explained [here](http://sasabus.org/opendata#plandata)
 
 The parameter you have to use is the "ORT_NR"
+
+For instance to see the data of "Piazza Matteotti", with ORT_NR 5211 the url would be:
+
+http://opensasa.info/SASAbusstop/#/5211
